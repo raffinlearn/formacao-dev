@@ -1,0 +1,44 @@
+
+# Python — cache e arquivos compilados
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# IDE e arquivos locais
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+
+# Documentação interna de acompanhamento
+professores/
+boletins/
+referencias/
+METODOLOGIA_GERAL.md
+PAINEL_GERAL.md
