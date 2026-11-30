@@ -12,29 +12,29 @@
 
 ## Progresso dos módulos
 
-| Módulo                    | Status       |
-| ------------------------- | ------------ |
-| 00 — Environment Setup    | Em andamento |
-| 01 — HTTP Fundamentals    | Pendente     |
-| 02 — REST API Design      | Pendente     |
-| 03 — FastAPI Fundamentals | Pendente     |
-| 04 — Pydantic Validation  | Pendente     |
-| 05 — CRUD & Architecture  | Pendente     |
-| 06 — Database Integration | Pendente     |
-| 07 — Automated Testing    | Pendente     |
-| 08 — API Security         | Pendente     |
-| 09 — Async & Production   | Pendente     |
-| 10 — Final Assessment     | Pendente     |
+| Módulo                    | Status    |
+| ------------------------- | --------- |
+| 00 — Environment Setup    | Concluído |
+| 01 — HTTP Fundamentals    | Concluído |
+| 02 — REST API Design      | Pendente  |
+| 03 — FastAPI Fundamentals | Pendente  |
+| 04 — Pydantic Validation  | Pendente  |
+| 05 — CRUD & Architecture  | Pendente  |
+| 06 — Database Integration | Pendente  |
+| 07 — Automated Testing    | Pendente  |
+| 08 — API Security         | Pendente  |
+| 09 — Async & Production   | Pendente  |
+| 10 — Final Assessment     | Pendente  |
 
 ## Matriz de competências
 
 | Competência                   | Nível atual | Meta do intensivo |
 | ----------------------------- | ----------- | ----------------- |
-| HTTP                          | 0           | 4                 |
+| HTTP                          | 3           | 4                 |
 | REST                          | 0           | 4                 |
 | API Design                    | 0           | 4                 |
 | FastAPI                       | 0           | 4                 |
-| Postman                       | 0           | 3                 |
+| Postman                       | 3           | 3                 |
 | OpenAPI / Swagger             | 0           | 3                 |
 | Pydantic                      | 0           | 3                 |
 | CRUD                          | 0           | 3                 |
@@ -63,4 +63,28 @@ A aprovação também exige demonstração prática das competências fundamenta
 
 ## Histórico de avaliações
 
-Nenhuma avaliação realizada.
+### 2026-11-30 — Module 01: HTTP Fundamentals
+
+- **Avaliação teórica:** 8,1/10.
+- **Desafio prático:** Aprovado.
+- **Resultado:** Módulo concluído.
+
+#### Competências demonstradas
+
+- Consumo de APIs externas.
+- Utilização dos métodos GET, POST, PUT, PATCH e DELETE.
+- Path Parameters e Query Parameters.
+- Request Body e Response Body.
+- Manipulação de dados JSON.
+- Configuração e interpretação de HTTP Headers.
+- Interpretação de status codes.
+- Autenticação introdutória com Bearer Token.
+- Collections, environments e variáveis no Postman.
+
+#### Pontos de reforço
+
+- Precisão do vocabulário técnico.
+- Status codes 422 e 500.
+- Cache-Control.
+- Idempotência aplicada a regras de negócio.
+- Princípios arquiteturais de REST.

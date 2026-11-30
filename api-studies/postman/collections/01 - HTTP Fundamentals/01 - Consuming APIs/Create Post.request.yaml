@@ -1,0 +1,15 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/posts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"userId\": 3,\r
+
+    \    \"title\": \"Learning REST APIs\",\r
+
+    \    \"body\": \"My first POST request.\"\r
+
+    }"
+order: 6000

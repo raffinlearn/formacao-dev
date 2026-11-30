@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{jsonplaceholder_url}}/posts"
+method: GET
+order: 1000

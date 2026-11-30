@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{jsonplaceholder_url}}/todos?userId=3&completed=true"
+method: GET
+queryParams:
+  - key: userId
+    value: "3"
+    disabled: false
+    description: ""
+  - key: completed
+    value: "true"
+    disabled: false
+    description: ""
+order: 3000

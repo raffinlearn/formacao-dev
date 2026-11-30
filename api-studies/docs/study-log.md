@@ -47,3 +47,44 @@ Registro cronológico das sessões de estudo, atividades práticas e decisões t
 - Configurar o ambiente FastAPI.
 - Executar a primeira aplicação.
 - Realizar a avaliação diagnóstica.
+
+--
+
+## 2026-11-30 — Session 002
+
+**Módulo:** 01 — Web, HTTP e fundamentos de APIs
+
+**Status:** Concluído.
+
+### Atividades realizadas
+
+- Consumo de APIs públicas utilizando JSONPlaceholder e HTTPBin.
+- Exercícios com GET, POST, PUT, PATCH e DELETE.
+- Consultas com Path Parameters e Query Parameters.
+- Navegação entre recursos aninhados.
+- Envio e interpretação de dados JSON.
+- Configuração e análise de HTTP Headers.
+- Parametrização de URLs utilizando Collection Variables e Path Variables.
+- Introdução à autenticação com Bearer Token.
+- Experimentação dos principais status codes HTTP.
+- Desafio prático independente utilizando o recurso todos.
+- Avaliação teórica direcionada a entrevistas técnicas.
+- Elaboração de material de revisão.
+
+### Resultados
+
+- Avaliação teórica: 8,1/10.
+- Desafio prático: Aprovado.
+- Módulo concluído.
+
+### Decisões pedagógicas
+
+- Priorizar aprendizagem prática combinada com fundamentação teórica.
+- Realizar avaliações ao final de cada módulo.
+- Reforçar vocabulário técnico direcionado a entrevistas.
+- Preservar exercícios anteriores como registro da evolução.
+- Centralizar materiais de revisão em docs/study-notes/.
+
+### Próximo módulo
+
+02 — REST e API Design.

@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{jsonplaceholder_url}}/todos/:id"
+method: PATCH
+pathVariables:
+  - key: id
+    value: "25"
+    description: ""
+body:
+  type: json
+  content: "{\r\n    \"completed\": true\r\n}"
+order: 5000

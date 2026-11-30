@@ -1,0 +1,5 @@
+$kind: http-request
+name: 01 - To-do List
+url: "{{jsonplaceholder_url}}/todos"
+method: GET
+order: 1000

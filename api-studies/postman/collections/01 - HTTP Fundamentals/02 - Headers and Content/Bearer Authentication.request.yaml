@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{httpbin_url}}/bearer"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: api-studies-token
+order: 4000

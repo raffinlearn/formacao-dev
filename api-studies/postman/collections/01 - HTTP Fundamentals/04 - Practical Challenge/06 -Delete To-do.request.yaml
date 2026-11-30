@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{jsonplaceholder_url}}/todos/:id"
+method: DELETE
+pathVariables:
+  id: "25"
+order: 6000

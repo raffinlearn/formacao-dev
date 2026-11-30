@@ -1,0 +1,17 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/posts/15
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"id\": 15,\r
+
+    \    \"userId\": 2,\r
+
+    \    \"title\": \"Updated Post\",\r
+
+    \    \"body\": \"Learning HTTP methods with postman\"\r
+
+    }"
+order: 7000
