@@ -1,0 +1,20 @@
+$kind: http-request
+description: |-
+  StartFragment
+
+  | Código | Nome | Utilização habitual |
+  | --- | --- | --- |
+  | 200 | OK | Operação bem-sucedida. |
+  | 201 | Created | Recurso criado. |
+  | 204 | No Content | Sucesso sem conteúdo na resposta. |
+  | 400 | Bad Request | Requisição inválida. |
+  | 401 | Unauthorized | Credenciais ausentes ou inválidas. |
+  | 403 | Forbidden | Acesso recusado. |
+  | 404 | Not Found | Recurso não encontrado. |
+  | 422 | Unprocessable Content | Conteúdo compreendido, mas que não pode ser processado semanticamente. |
+  | 500 | Internal Server Error | Erro interno inesperado no servidor. |
+url: "{{httpbin_url}}/status/:code"
+method: GET
+pathVariables:
+  code: "204"
+order: 1000

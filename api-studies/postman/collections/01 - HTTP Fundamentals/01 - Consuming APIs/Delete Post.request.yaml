@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{jsonplaceholder_url}}/posts/:id"
+method: DELETE
+pathVariables:
+  - key: id
+    value: ""
+    description: ""
+order: 9000

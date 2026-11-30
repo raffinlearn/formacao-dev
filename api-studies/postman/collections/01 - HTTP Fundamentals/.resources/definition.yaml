@@ -1,2 +1,12 @@
 $kind: collection
 description: Practical exercises covering HTTP methods, headers, parameters, request bodies and status codes.
+variables:
+  - key: jsonplaceholder_url
+    value: ""
+    disabled: false
+  - key: httpbin_url
+    value: ""
+    disabled: false
+  - key: bearer_token_0zbb
+    secret: true
+    disabled: false

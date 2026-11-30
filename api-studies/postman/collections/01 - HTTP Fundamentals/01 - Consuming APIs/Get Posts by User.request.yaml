@@ -1,0 +1,9 @@
+$kind: http-request
+url: https://jsonplaceholder.typicode.com/posts?userId=3
+method: GET
+queryParams:
+  - key: userId
+    value: "3"
+    disabled: false
+    description: ""
+order: 3000
