@@ -85,6 +85,39 @@ Registro cronológico das sessões de estudo, atividades práticas e decisões t
 - Preservar exercícios anteriores como registro da evolução.
 - Centralizar materiais de revisão em docs/study-notes/.
 
+## 2026-12-02 — Modules 02 & 03
+
+**Módulos:** REST API Design & FastAPI Fundamentals.
+
+**Status:** Concluídos.
+
+### Atividades realizadas
+
+- Estudo dos fundamentos e restrições arquiteturais de REST.
+- Design dos recursos e contratos da Products API.
+- Implementação de uma aplicação FastAPI.
+- Desenvolvimento dos seis endpoints fundamentais de CRUD.
+- Implementação de filtros opcionais e combinados.
+- Introdução ao Pydantic e aos schemas de entrada.
+- Tratamento de exceções HTTP.
+- Exploração de OpenAPI, Swagger UI e ReDoc.
+- Personalização dos metadados e documentação dos endpoints.
+- Validação manual das operações.
+- Elaboração de material de revisão para entrevistas.
+
+### Resultado
+
+Products API v0.1.0 funcional, com armazenamento em memória e documentação personalizada.
+
+### Decisões técnicas
+
+- Identificadores gerados pelo servidor.
+- Status do produto determinado pela disponibilidade de estoque.
+- Schemas distintos para cadastro e atualização parcial.
+- Armazenamento temporário em memória.
+- Validação avançada e utilização de Decimal no módulo 04.
+- Refatoração, paginação, ordenação e versionamento no módulo 05.
+
 ### Próximo módulo
 
-02 — REST e API Design.
+04 — Pydantic & Validation.

@@ -16,8 +16,8 @@
 | ------------------------- | --------- |
 | 00 — Environment Setup    | Concluído |
 | 01 — HTTP Fundamentals    | Concluído |
-| 02 — REST API Design      | Pendente  |
-| 03 — FastAPI Fundamentals | Pendente  |
+| 02 — REST API Design      | Concluído |
+| 03 — FastAPI Fundamentals | Concluído |
 | 04 — Pydantic Validation  | Pendente  |
 | 05 — CRUD & Architecture  | Pendente  |
 | 06 — Database Integration | Pendente  |
@@ -31,13 +31,13 @@
 | Competência                   | Nível atual | Meta do intensivo |
 | ----------------------------- | ----------- | ----------------- |
 | HTTP                          | 3           | 4                 |
-| REST                          | 0           | 4                 |
-| API Design                    | 0           | 4                 |
-| FastAPI                       | 0           | 4                 |
+| REST                          | 2           | 4                 |
+| API Design                    | 3           | 4                 |
+| FastAPI                       | 2           | 4                 |
 | Postman                       | 3           | 3                 |
-| OpenAPI / Swagger             | 0           | 3                 |
-| Pydantic                      | 0           | 3                 |
-| CRUD                          | 0           | 3                 |
+| OpenAPI / Swagger             | 3           | 3                 |
+| Pydantic                      | 2           | 3                 |
+| CRUD                          | 2           | 3                 |
 | Arquitetura de APIs           | 0           | 3                 |
 | Integração com banco de dados | 0           | 3                 |
 | Testes automatizados de APIs  | 0           | 3                 |
@@ -88,3 +88,33 @@ A aprovação também exige demonstração prática das competências fundamenta
 - Cache-Control.
 - Idempotência aplicada a regras de negócio.
 - Princípios arquiteturais de REST.
+
+### 2026-12-02 — Modules 02 & 03: REST API Design & FastAPI Fundamentals
+
+- **Avaliação prática:** Aprovado.
+- **Projeto:** Products API v0.1.0.
+- **Resultado:** Módulos concluídos.
+
+#### Competências demonstradas
+
+- Design de recursos e endpoints REST.
+- Definição de contratos de API.
+- Desenvolvimento de aplicações FastAPI.
+- Implementação de CRUD em memória.
+- Path Parameters e Query Parameters.
+- Combinação de filtros opcionais.
+- Introdução aos modelos Pydantic.
+- Tratamento de erros com HTTPException.
+- Utilização de OpenAPI, Swagger UI e ReDoc.
+- Personalização da documentação da API.
+- Validação manual de endpoints.
+
+#### Pontos de reforço
+
+- Autonomia na implementação de endpoints.
+- Validação avançada com Pydantic.
+- Manipulação de modelos e dicionários.
+- Separação de responsabilidades.
+- Princípios arquiteturais de REST.
+
+A avaliação técnica integrada será realizada ao final do módulo 05.
