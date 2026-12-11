@@ -118,6 +118,42 @@ Products API v0.1.0 funcional, com armazenamento em memória e documentação pe
 - Validação avançada e utilização de Decimal no módulo 04.
 - Refatoração, paginação, ordenação e versionamento no módulo 05.
 
-### Próximo módulo
+--
 
-04 — Pydantic & Validation.
+## 2026-12-02 a 2026-12-10 — Module 04
+
+**Módulo:** Pydantic & Validation.
+
+**Status:** Concluído.
+
+### Atividades realizadas
+
+- Estudo do BaseModel e dos mecanismos de validação do Pydantic.
+- Implementação de restrições utilizando Field.
+- Substituição de float por Decimal nos valores monetários.
+- Padronização dos tipos utilizados nos filtros e schemas.
+- Implementação de validators personalizados.
+- Normalização dos nomes dos produtos.
+- Validação de atualizações parciais.
+- Tratamento de valores nulos explícitos.
+- Implementação de Response Models.
+- Refatoração dos schemas utilizando herança.
+- Revisão do código da Products API.
+- Atualização da aplicação para a versão 0.2.0.
+
+### Decisões técnicas
+
+- Utilizar Decimal para valores monetários.
+- Separar schemas de entrada e saída.
+- Centralizar campos e comportamentos compartilhados em ProductBase.
+- Preservar um schema específico para atualizações parciais.
+- Utilizar PostgreSQL e SQLAlchemy nos próximos projetos.
+
+### Próximas etapas
+
+1. Desenvolver a WorkoutAPI — desafio de projeto da DIO.
+2. Integrar os módulos 05 e 06 ao desenvolvimento da WorkoutAPI.
+3. Estudar Docker, Docker Compose, Alembic e programação assíncrona.
+4. Concluir os módulos restantes do intensivo.
+5. Realizar a avaliação técnica final.
+6. Desenvolver a camada de API do FundWatch.
