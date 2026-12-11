@@ -1,10 +1,12 @@
+from decimal import Decimal
+
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
+from pydantic import BaseModel, Field, field_validator
 
 app = FastAPI(
     title="Products API",
     description="REST API for product and inventory management.",
-    version="0.1.0",
+    version="0.2.0",
 )
 
 
@@ -12,48 +14,95 @@ products = [
     {
         "id": 1,
         "name": "Keyboard",
-        "price": 149.90,
+        "price": Decimal("149.90"),
         "stock": 20,
         "active": True,
     },
     {
         "id": 2,
         "name": "Mouse",
-        "price": 89.90,
+        "price": Decimal("89.90"),
         "stock": 5,
         "active": True,
     },
     {
         "id": 3,
         "name": "Headset",
-        "price": 249.90,
+        "price": Decimal("249.90"),
         "stock": 0,
         "active": False,
     },
 ]
 
 
-class ProductCreate(BaseModel):
-    name: str
-    price: float
-    stock: int = 0
+class ProductBase(BaseModel):
+    name: str = Field(min_length=1, max_length=100)
+    price: Decimal = Field(gt=0, max_digits=10, decimal_places=2)
+    stock: int = Field(ge=0)
+
+    @field_validator("name")
+    @classmethod
+    def validate_name(cls, value: str) -> str:
+        value = value.strip()
+
+        if not value:
+            raise ValueError("Product name cannot be blank")
+
+        return value
+
+
+class ProductCreate(ProductBase):
+    stock: int = Field(ge=0, default=0)
 
 
 class ProductUpdate(BaseModel):
-    name: str | None = None
-    price: float | None = None
-    stock: int | None = None
+    name: str | None = Field(
+        default=None,
+        min_length=1,
+        max_length=100,
+    )
+
+    price: Decimal | None = Field(
+        default=None,
+        gt=0,
+        max_digits=10,
+        decimal_places=2,
+    )
+
+    stock: int | None = Field(
+        default=None,
+        ge=0,
+    )
+
+    @field_validator("name", "price", "stock")
+    @classmethod
+    def reject_null(cls, value):
+        if value is None:
+            raise ValueError("Field cannot be null")
+
+        return value
+
+    @field_validator("name")
+    @classmethod
+    def validate_name(cls, value: str) -> str:
+        return ProductBase.validate_name(value)
+
+
+class ProductResponse(ProductBase):
+    id: int
+    active: bool
 
 
 @app.get(
     "/products",
+    response_model=list[ProductResponse],
     tags=["Products"],
     summary="List products",
     description="Retrieve products with optional filters.",
 )
 def list_products(
     active: bool | None = None,
-    max_price: float | None = None,
+    max_price: Decimal | None = None,
     min_stock: int | None = None,
 ):
     filtered_products = products
@@ -78,6 +127,7 @@ def list_products(
 
 @app.get(
     "/products/{product_id}",
+    response_model=ProductResponse,
     tags=["Products"],
     summary="Get product by ID",
     description="Retrieve a specific product by its identifier.",
@@ -93,6 +143,7 @@ def get_product(product_id: int):
 
 @app.post(
     "/products",
+    response_model=ProductResponse,
     status_code=201,
     tags=["Products"],
     summary="Create product",
@@ -117,6 +168,7 @@ def create_product(product: ProductCreate):
 
 @app.put(
     "/products/{product_id}",
+    response_model=ProductResponse,
     tags=["Products"],
     summary="Replace product",
     description="Replace an existing product.",
@@ -137,6 +189,7 @@ def replace_product(product_id: int, product: ProductCreate):
 
 @app.patch(
     "/products/{product_id}",
+    response_model=ProductResponse,
     tags=["Products"],
     summary="Update product",
     description="Partially update an existing product.",

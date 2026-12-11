@@ -117,4 +117,42 @@ A aprovação também exige demonstração prática das competências fundamenta
 - Separação de responsabilidades.
 - Princípios arquiteturais de REST.
 
+### 2026-12-10 — Module 04: Pydantic & Validation
+
+- **Avaliação prática:** Aprovado na revisão de código.
+- **Projeto:** Products API v0.2.0.
+- **Resultado:** Conteúdo do módulo concluído.
+
+#### Competências demonstradas
+
+- Modelagem de dados com BaseModel.
+- Validação declarativa com Field.
+- Representação de valores monetários com Decimal.
+- Validação personalizada com field_validator.
+- Normalização de dados.
+- Validação de atualizações parciais.
+- Rejeição de valores nulos explícitos.
+- Utilização de model_dump(exclude_unset=True).
+- Validação, filtragem e serialização de respostas com Response Models.
+- Herança multinível e reutilização de schemas.
+- Aplicação dos princípios de POO e DRY.
+
+#### Pontos de reforço
+
+- BaseModel e sua relação com POO.
+- Model dump, exclude_unset e exclude_none.
+- Documentação dos endpoints: tags, summary, description e responses.
+- Status codes HTTP.
+- Implementação independente de endpoints e schemas.
+- Code reading e debugging.
+- Revisão geral dos fundamentos de APIs.
+
+A avaliação independente será realizada durante a continuidade do intensivo.
+
+#### Limitações conhecidas
+
+- O OpenAPI do ProductUpdate ainda descreve campos anuláveis, embora os validators rejeitem valores nulos explícitos.
+- Os dados permanecem armazenados em memória.
+- A confirmação reproduzível dos testes de regressão permanece pendente.
+
 A avaliação técnica integrada será realizada ao final do módulo 05.
